@@ -159,7 +159,7 @@ ol.chain{grid-template-columns:minmax(0,1fr)}
 <section class="can"><div class="w">
 <h2>What you can do with it</h2>
 <div class="g">
-<div><h3>Narrow it down</h3><p>By subject, law school, period, or single works and authors.</p></div>
+<div><h3>Narrow it down</h3><p>By subject, law school, period, single works and authors, or your own collection of books.</p></div>
 <div><h3>Read on</h3><p>See what stands before and after a passage, footnotes included.</p></div>
 <div><h3>Follow a chain</h3><p>See the narrators of a hadith and the same hadith in other books.</p></div>
 <div><h3>Ask in your language</h3><p>With a language model on your computer. The page itself speaks English, Arabic, Turkish and German.</p></div>
@@ -175,7 +175,7 @@ ol.chain{grid-template-columns:minmax(0,1fr)}
 <div><b>Double-click to start</b>On Windows <code>start-windows.bat</code>, on a Mac <code>start-mac.command</code>. It asks once, then installs and downloads everything.</div>
 <div><b>Ask</b>The search page opens in your browser. Next time the same click is enough.</div>
 </div>
-<p class="must"><strong>Good to know:</strong> the library needs about 62 GB of free space. The program also fetches the required embedding model, <a href="https://huggingface.co/nvidia/Nemotron-3-Embed-1B-BF16">nvidia/Nemotron-3-Embed-1B-BF16</a>. With any other embedding model the results are meaningless.</p>
+<p class="must"><strong>Good to know:</strong> the library needs about 62 GB of free space, or about 93 GB together with the second library, OpenITI (<code>python3 start.py --openiti</code>). The program also fetches the required embedding model, <a href="https://huggingface.co/nvidia/Nemotron-3-Embed-1B-BF16">nvidia/Nemotron-3-Embed-1B-BF16</a>. With any other embedding model the results are meaningless.</p>
 <div class="row"><a class="b" href="https://github.com/maktabati-ai/maktabati-rag">Download on GitHub</a><a class="b" style="background:none;color:var(--green);box-shadow:inset 0 0 0 1.5px var(--green)" href="https://github.com/maktabati-ai/maktabati-rag/blob/main/docs/GUIDE.md">Step-by-step guide</a><a class="b" style="background:none;color:var(--green);box-shadow:inset 0 0 0 1.5px var(--green)" href="https://github.com/maktabati-ai/maktabati-rag/blob/main/docs/ANLEITUNG.de.md" hreflang="de" lang="de">Anleitung auf Deutsch</a></div>
 <p class="note">This is a first version. It has been tested on one Linux computer; Windows and Mac have not been tried yet. If something fails, please tell us on GitHub.</p>
 </div></section>
@@ -193,7 +193,7 @@ ol.chain{grid-template-columns:minmax(0,1fr)}
 <h2>Open data</h2>
 <p class="lead">For developers and researchers: texts, vectors and ready-made indexes. License CC BY-NC-SA 4.0.</p>
 <div class="r"><h3>Shamela, version 2</h3><p>8,587 books and the Quran, 11,773,526 entries. December 2026.</p><a class="b" href="https://huggingface.co/datasets/Maktabati/shamela-v2">View data</a></div>
-<div class="r"><h3>OpenITI, version 1</h3><p>8,943 works in Arabic, Persian, Turkish and Urdu, made in 2025 with an older method and another embedding model (multilingual-e5-base). Version 2 is in preparation.</p><a class="b" href="https://huggingface.co/datasets/Maktabati/openiti-vectors">View data</a></div>
+<div class="r"><h3>OpenITI, version 2</h3><p>9,507 works in Arabic and Persian and the Quran, 7,852,978 entries. December 2026. Includes Shia, Zaydi and Ibadi collections. About 2,189 works are also in Shamela. The program can search both libraries together.</p><a class="b" href="https://huggingface.co/datasets/Maktabati/openiti-v2">View data</a></div>
 </div></section>
 </main>
 
