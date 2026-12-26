@@ -188,6 +188,18 @@ ol.chain{grid-template-columns:minmax(0,1fr)}
 <p class="note">This is a first version. It has been tested on one Linux computer; Windows and Mac have not been tried yet. If something fails, please tell us on GitHub.</p>
 </div></section>
 
+<section class="fair" id="quality"><div class="w">
+<h2>What to expect</h2>
+<p>Downloading the library is only the first step. How good the results are also depends on how you search and which language model you use.</p>
+<ul>
+<li><strong>Whole library for an overview.</strong> For 92 % of 59 research questions, at least one of the first ten passages answered the question.</li>
+<li><strong>Narrow it down to read a scholar himself.</strong> For 21 questions about a scholar or work, an answer from his own books was in the first ten for 10 % in the whole library, and for 81 % when the search was limited to those books.</li>
+<li><strong>One particular passage is harder to find:</strong> 51 % in the whole library, 80 % with the right subject and period, 90 % in the right book (348 questions in Arabic, first ten results).</li>
+<li><strong>The right place matters more than the language model.</strong> In a second test with 100 questions, three models found the target passage about equally often: for 18 to 24 % of German and Turkish and 38 to 42 % of Arabic questions in the whole library, but for 80 to 91 % in the right book. Turkish questions must be translated into Arabic first.</li>
+</ul>
+<p><strong>How to read these numbers:</strong> they are a sign that the basic search works reliably, not an absolute measure of quality. In the tests for one particular passage, the passage was picked first and a question was then written for it. Only that passage counts, even if another one answers better. The filters were always correct. Language models wrote the questions and judged the passages, and no scholar has checked them. Real quality can only be judged by people who ask their own questions and know the sources. <a href="https://github.com/maktabati-ai/maktabati-rag/blob/main/METHODS.md">All measurements</a></p>
+</div></section>
+
 <section class="fair"><div class="w">
 <h2>A search tool, not a source of fatwas</h2>
 <ul>
