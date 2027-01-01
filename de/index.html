@@ -100,15 +100,22 @@ ol.chain{grid-template-columns:minmax(0,1fr)}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 .lg{display:flex;flex-wrap:wrap;gap:2px 14px;font-size:15px;border-inline-start:1px solid #ffffff33;padding-inline-start:18px}.lg a[aria-current]{color:var(--mint);font-weight:600}.lg [lang=ar]{font-size:17px;line-height:1.3}
 @media(max-width:860px){.lg{flex-basis:100%;border:0;padding:0}}
+.top .only{font-size:17px;max-width:52ch;margin:0 0 26px;padding:12px 18px;border:1.5px solid var(--gold);border-radius:14px;color:#f3f7f3}.only strong{color:var(--gold)}.only a{color:#fff}
+.ki{background:var(--sage)}.ki .g{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px;margin-top:32px}
+.ki .c{background:#fff;border-radius:20px;padding:clamp(20px,3vw,32px)}.ki .c p{margin-top:10px}.ki .c .b{margin-top:18px}.ki h3{font:600 23px/1.3 var(--serif)}
+.adr{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:16px;padding:10px 10px 10px 16px;border-radius:14px;background:var(--night);direction:ltr}
+.adr code{flex:1 1 230px;color:var(--mint);font-size:16px}.adr button{min-height:44px;padding:0 18px;border:0;border-radius:22px;background:var(--mint);color:#06251b;font:600 15px system-ui,sans-serif;cursor:pointer}.adr button:hover{background:#a5efca}
+@media(max-width:860px){.ki .g{grid-template-columns:minmax(0,1fr)}}
 </style>
 </head>
 <body>
 <header class="hero"><div class="w">
-<nav aria-label="Hauptmenü"><a class="m" href="#top" id="top">maktabati</a><a href="#example">Beispiele</a><a href="#start">Einrichten</a><a href="#data">Daten</a><span class="lg" role="group" aria-label="Sprache"><a href="/" lang="en" hreflang="en">English</a><a href="/de/" lang="de" hreflang="de" aria-current=page>Deutsch</a><a href="/tr/" lang="tr" hreflang="tr">Türkçe</a><a href="/ar/" lang="ar" hreflang="ar">العربية</a></span></nav>
+<nav aria-label="Hauptmenü"><a class="m" href="#top" id="top">maktabati</a><a href="#example">Beispiele</a><a href="#ai">KI verbinden</a><a href="#start">Einrichten</a><a href="#data">Daten</a><span class="lg" role="group" aria-label="Sprache"><a href="/" lang="en" hreflang="en">English</a><a href="/de/" lang="de" hreflang="de" aria-current=page>Deutsch</a><a href="/tr/" lang="tr" hreflang="tr">Türkçe</a><a href="/ar/" lang="ar" hreflang="ar">العربية</a></span></nav>
 <div class="top">
 <div>
 <h1>Tausende islamische Originalwerke, nur Sekunden entfernt.</h1>
 <p><strong>Gib deine Frage ganz normal ein</strong> und finde, was du suchst, mit Buch, Verfasser, Band und Seite. Durchsucht werden zwei Bibliotheken: Schamila und OpenITI.</p>
+<p class="only"><strong>Nur Suche, keine Übersetzung.</strong> Stell deine Frage bitte auf Arabisch. Die Treffer sind Originaltexte, meist arabisch. <a href="#ai">Oder verbinde deine KI: Sie übersetzt Frage und Treffer für dich.</a></p>
 <div class="row"><a class="b" href="https://huggingface.co/spaces/Maktabati/shamela-search">Im Browser ausprobieren</a><a class="b o" href="#start">Ganze Bibliothek holen</a></div>
 <p class="small">Die Online-Demo ist nur ein kleines Beispiel: 59 bekannte Werke und der Koran, noch ohne Sprachmodell. Die Bücher sind arabisch. Kostenlos und ohne Abo, صدقة جارية</p>
 </div>
@@ -162,14 +169,23 @@ ol.chain{grid-template-columns:minmax(0,1fr)}
 <li><b>Muslim</b><span lang="ar">مسلم بن الحجاج</span>Verfasser des Buches</li>
 </ol>
 <p class="note">Tipp im Programm auf einen Namen, und du liest, was die Hadithgelehrten über diesen Überlieferer sagten, mit Buch und Seite. Unter der Kette steht, wo du den Hadith noch findest, zum Beispiel al-Buchari 1/6. Ketten gibt es für zehn Hadith-Ausgaben. Der Computer hat sie zugeordnet, da können Fehler drin sein. Und eine Kette allein sagt nicht, ob der Hadith authentisch ist.</p></div>
-<p style="border-inline-start:4px solid #1b6b4f;padding:4px 0 4px 16px;margin-top:28px"><strong>Fragen in deiner Sprache.</strong> Wenn du ein Sprachmodell anschließt (MCP oder Skill), wird es einfacher: Du fragst auf Deutsch, es sucht für dich in den Büchern und erklärt, was es gefunden hat, mit Buch und Seite. Wichtig zu wissen: Übersetzen tut das Sprachmodell, nicht die Bibliothek. Sie findet nur die Stellen und zeigt das Original, meist auf Arabisch. Für ganze Bücher ist das nicht gedacht. Und weil sich ein Sprachmodell irren kann, schau immer ins Original.</p>
 <p class="note">Die kurzen Übersetzungen hier stammen von uns, damit du das Beispiel verstehst. Die Angaben zu den Überlieferern sind aus Ibn Hadschar gekürzt.</p>
+</div></section>
+
+<section id="ai" class="ki"><div class="w">
+<h2>In deiner Sprache fragen, mit deiner eigenen KI</h2>
+<p class="lead">Die Bibliothek selbst übersetzt nicht. Ein Sprachmodell kann das: Mit Maktabati verbunden, überträgt es deine Frage ins Arabische, sucht in den Büchern und erklärt dir, was es gefunden hat, mit Buch und Seite.</p>
+<div class="g">
+<div class="c"><h3>Sofort ausprobieren, ohne Installation</h3><p>Trag diese Adresse in einem KI-Programm ein, das MCP-Server über eine Adresse annimmt. Eine Anmeldung ist nicht nötig.</p><div class="adr"><code id="mcp">https://maktabati-shamela-search.hf.space/mcp</code><button type="button" id="copy" data-done="Kopiert">Kopieren</button></div><p class="note">Dahinter steht die kleine Demo mit 59 Werken und dem Koran. Sie ist ein Testangebot und kann langsam sein. Antwortet sie nicht, schläft sie: Dann einmal die <a href="https://huggingface.co/spaces/Maktabati/shamela-search">Demo-Seite</a> öffnen.</p></div>
+<div class="c"><h3>Mit deinen eigenen Büchern</h3><p>Installier das Programm und klick auf „Mit meiner KI verbinden“. Dort steht die fertige Einstellung, zum Beispiel für LM Studio, Claude Desktop, Claude Code oder Codex. Deine KI sucht dann genau in den Büchern, die du gewählt hast.</p><a class="b" href="https://github.com/maktabati-ai/maktabati-rag/blob/main/docs/ANLEITUNG.de.md#schritt-2-mit-deinem-ki-assistenten-verbinden">So verbindest du deine KI</a></div>
+</div>
+<p class="note">Frag zum Beispiel: „Suche nur im Koran nach Versen über Geduld.“ Bei einem Modell in der Cloud gehen deine Frage und die gefundenen Stellen an den Anbieter. Ein Sprachmodell kann sich irren, schau deshalb immer ins Original.</p>
 </div></section>
 
 <section class="can"><div class="w">
 <h2>Was du damit machen kannst</h2>
 <div class="g">
-<div><h3>Eingrenzen</h3><p>Nur hanafitisches Fiqh, nur ein Gelehrter oder nur deine eigene Bücherliste? Das stellst du selbst ein.</p></div>
+<div><h3>Eingrenzen</h3><p>Nur hanafitisches Fiqh, nur ein Gelehrter, nur deine eigene Bücherliste oder nur der Koran? Das stellst du selbst ein.</p></div>
 <div><h3>Weiterlesen</h3><p>Du kannst lesen, was davor und danach steht, auch die Fußnoten.</p></div>
 <div><h3>Einer Kette folgen</h3><p>Wer hat den Hadith überliefert, und in welchen Büchern steht er noch?</p></div>
 <div><h3>In deiner Sprache fragen</h3><p>Mit einem Sprachmodell auf deinem Rechner. Die Suchseite selbst gibt es auf Deutsch, Englisch, Arabisch und Türkisch.</p></div>
@@ -225,6 +241,7 @@ ol.chain{grid-template-columns:minmax(0,1fr)}
 <script>
 {const T=[...document.querySelectorAll('[role=tab]')],go=i=>T.forEach((t,k)=>{t.setAttribute('aria-selected',k==i);t.tabIndex=k==i?0:-1;document.getElementById('p'+k).hidden=k!=i});
 T.forEach((t,i)=>{t.onclick=()=>go(i);t.onkeydown=e=>{const d={ArrowRight:1,ArrowLeft:-1}[e.key];if(d){const n=(i+d+T.length)%T.length;go(n);T[n].focus()}}})}
+document.getElementById('copy').onclick=e=>{const b=e.currentTarget,t=b.textContent,c=document.getElementById('mcp');navigator.clipboard.writeText(c.textContent).then(()=>{b.textContent=b.dataset.done;setTimeout(()=>b.textContent=t,2000)}).catch(()=>getSelection().selectAllChildren(c))};
 </script>
 </body>
 </html>

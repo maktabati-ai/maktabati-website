@@ -100,15 +100,22 @@ ol.chain{grid-template-columns:minmax(0,1fr)}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 .lg{display:flex;flex-wrap:wrap;gap:2px 14px;font-size:15px;border-inline-start:1px solid #ffffff33;padding-inline-start:18px}.lg a[aria-current]{color:var(--mint);font-weight:600}.lg [lang=ar]{font-size:17px;line-height:1.3}
 @media(max-width:860px){.lg{flex-basis:100%;border:0;padding:0}}
+.top .only{font-size:17px;max-width:52ch;margin:0 0 26px;padding:12px 18px;border:1.5px solid var(--gold);border-radius:14px;color:#f3f7f3}.only strong{color:var(--gold)}.only a{color:#fff}
+.ki{background:var(--sage)}.ki .g{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px;margin-top:32px}
+.ki .c{background:#fff;border-radius:20px;padding:clamp(20px,3vw,32px)}.ki .c p{margin-top:10px}.ki .c .b{margin-top:18px}.ki h3{font:600 23px/1.3 var(--serif)}
+.adr{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:16px;padding:10px 10px 10px 16px;border-radius:14px;background:var(--night);direction:ltr}
+.adr code{flex:1 1 230px;color:var(--mint);font-size:16px}.adr button{min-height:44px;padding:0 18px;border:0;border-radius:22px;background:var(--mint);color:#06251b;font:600 15px system-ui,sans-serif;cursor:pointer}.adr button:hover{background:#a5efca}
+@media(max-width:860px){.ki .g{grid-template-columns:minmax(0,1fr)}}
 </style>
 </head>
 <body>
 <header class="hero"><div class="w">
-<nav aria-label="Ana menü"><a class="m" href="#top" id="top">maktabati</a><a href="#example">Örnekler</a><a href="#start">Kurulum</a><a href="#data">Veriler</a><span class="lg" role="group" aria-label="Dil"><a href="/" lang="en" hreflang="en">English</a><a href="/de/" lang="de" hreflang="de">Deutsch</a><a href="/tr/" lang="tr" hreflang="tr" aria-current=page>Türkçe</a><a href="/ar/" lang="ar" hreflang="ar">العربية</a></span></nav>
+<nav aria-label="Ana menü"><a class="m" href="#top" id="top">maktabati</a><a href="#example">Örnekler</a><a href="#ai">Yapay zekânı bağla</a><a href="#start">Kurulum</a><a href="#data">Veriler</a><span class="lg" role="group" aria-label="Dil"><a href="/" lang="en" hreflang="en">English</a><a href="/de/" lang="de" hreflang="de">Deutsch</a><a href="/tr/" lang="tr" hreflang="tr" aria-current=page>Türkçe</a><a href="/ar/" lang="ar" hreflang="ar">العربية</a></span></nav>
 <div class="top">
 <div>
 <h1>Binlerce İslami eser elinin altında.</h1>
 <p><strong>Aklındakini yaz</strong>, kitabıyla, sayfasıyla önüne gelsin. Üstelik tek değil, iki kütüphane: Şâmile ve OpenITI.</p>
+<p class="only"><strong>Yalnızca arama, çeviri yok.</strong> Lütfen sorunu Arapça yaz. Sonuçlar asıl metinlerdir, çoğu Arapçadır. <a href="#ai">Ya da yapay zekânı bağla: Soruyu da sonuçları da senin için çevirir.</a></p>
 <div class="row"><a class="b" href="https://huggingface.co/spaces/Maktabati/shamela-search">Tarayıcıda dene</a><a class="b o" href="#start">Kütüphanenin tamamını indir</a></div>
 <p class="small">İnternetteki deneme sürümü küçük bir örnek: 59 meşhur eser ve Kur’an. Kitaplar Arapça. Ücretsiz, üyelik yok. Sadaka-i cariye olsun diye (صدقة جارية).</p>
 </div>
@@ -162,14 +169,23 @@ ol.chain{grid-template-columns:minmax(0,1fr)}
 <li><b>Müslim</b><span lang="ar">مسلم بن الحجاج</span>kitabın müellifi</li>
 </ol>
 <p class="note">Programda bir isme dokun, âlimlerin o râvi için ne dediğini kitabıyla, sayfasıyla oku. İsnadın altında aynı hadis başka nerede geçiyor, onu da görürsün, mesela Buhârî 1/6. İsnadlar on hadis kitabı baskısında var. Bunları bilgisayar eşleştirdi, arada hata olabilir. İsnadı görmek hadisin sahih olduğu anlamına gelmez.</p></div>
-<p style="border-inline-start:4px solid #1b6b4f;padding:4px 0 4px 16px;margin-top:28px"><strong>Kaynaklarla kendi dilinde konuş.</strong> Bilgisayarına bir yapay zekâ bağlarsan iş daha da kolaylaşır: Türkçe sorarsın, o senin yerine kitaplarda arar, bulduğunu anlatır, kitabını ve sayfasını da söyler. Ama unutma: Tercüme eden kütüphane değil, yapay zekâ. O da yanılabilir. Metinlerin çoğu Arapça, işin aslı onlarda.</p>
 <p class="note">Buradaki kısa tercümeler bizim, örneği anlayasın diye. Râvilerle ilgili notlar İbn Hacer’den kısaltıldı.</p>
+</div></section>
+
+<section id="ai" class="ki"><div class="w">
+<h2>Kendi yapay zekânla, kendi dilinde sor</h2>
+<p class="lead">Kütüphane çeviri yapmaz ama yapay zekâ yapar. Maktabati’ye bağlarsan sorunu Arapçaya çevirir, kitaplarda arar, bulduğunu kitabıyla ve sayfasıyla sana anlatır.</p>
+<div class="g">
+<div class="c"><h3>Hiçbir şey kurmadan hemen dene</h3><p>Adresle MCP sunucusu eklenebilen bir yapay zekâ programına şu adresi yaz. Üyelik gerekmez.</p><div class="adr"><code id="mcp">https://maktabati-shamela-search.hf.space/mcp</code><button type="button" id="copy" data-done="Kopyalandı">Kopyala</button></div><p class="note">Bu adreste 59 eserlik küçük deneme sürümü ve Kur’an var. Deneme amaçlıdır, yavaş olabilir. Cevap vermiyorsa uykudadır: <a href="https://huggingface.co/spaces/Maktabati/shamela-search">Deneme sayfasını</a> bir kez aç, uyanır.</p></div>
+<div class="c"><h3>Kendi seçtiğin kitaplarla</h3><p>Programı kur, “Yapay zekâma bağla” düğmesine bas. LM Studio, Claude Desktop, Claude Code ya da Codex için hazır ayarlar çıkar. Yapay zekân tam da senin seçtiğin kitaplarda arar.</p><a class="b" href="https://github.com/maktabati-ai/maktabati-rag/blob/main/docs/GUIDE.md#step-2-connect-your-ai-assistant">Nasıl bağlanır (İngilizce)</a></div>
+</div>
+<p class="note">Mesela şöyle sor: “Sadece Kur’an’da ara, sabırla ilgili ayetleri bul.” Bulutta çalışan bir model kullanırsan sorun ve bulunan metinler o şirkete gider. Yapay zekâ yanılabilir, onun için hep aslına bak.</p>
 </div></section>
 
 <section class="can"><div class="w">
 <h2>Neler yapabilirsin?</h2>
 <div class="g">
-<div><h3>Aramayı daralt</h3><p>Sadece Hanefî fıkhı mı, sadece bir müellif mi, yoksa kendi seçtiğin kitaplar mı? Sen seçersin.</p></div>
+<div><h3>Aramayı daralt</h3><p>Sadece Hanefî fıkhı mı, sadece bir müellif mi, kendi seçtiğin kitaplar mı, yoksa sadece Kur’an mı? Sen seçersin.</p></div>
 <div><h3>Devamını oku</h3><p>Beğendiğin yerin başını sonunu da oku, dipnotları da yanında.</p></div>
 <div><h3>İsnadın izini sür</h3><p>Hadisi kimler rivayet etmiş, başka hangi kitaplarda geçiyor, gör.</p></div>
 <div><h3>Kendi dilinde sor</h3><p>Yapay zekân varsa Türkçe sor. Yoksa Arapça yaz, daha iyi bulur. Sayfa Türkçe, Arapça, İngilizce ve Almanca.</p></div>
@@ -225,6 +241,7 @@ ol.chain{grid-template-columns:minmax(0,1fr)}
 <script>
 {const T=[...document.querySelectorAll('[role=tab]')],go=i=>T.forEach((t,k)=>{t.setAttribute('aria-selected',k==i);t.tabIndex=k==i?0:-1;document.getElementById('p'+k).hidden=k!=i});
 T.forEach((t,i)=>{t.onclick=()=>go(i);t.onkeydown=e=>{const d={ArrowRight:1,ArrowLeft:-1}[e.key];if(d){const n=(i+d+T.length)%T.length;go(n);T[n].focus()}}})}
+document.getElementById('copy').onclick=e=>{const b=e.currentTarget,t=b.textContent,c=document.getElementById('mcp');navigator.clipboard.writeText(c.textContent).then(()=>{b.textContent=b.dataset.done;setTimeout(()=>b.textContent=t,2000)}).catch(()=>getSelection().selectAllChildren(c))};
 </script>
 </body>
 </html>

@@ -103,15 +103,22 @@ ol.chain{grid-template-columns:minmax(0,1fr)}
 body,.tabs button{font-family:"Noto Naskh Arabic","Geeza Pro","Amiri","Traditional Arabic",Tahoma,sans-serif;font-size:19px;line-height:1.8}.tabs button{font-size:17px}h1,h2{line-height:1.35;letter-spacing:0}:root{--serif:"Noto Naskh Arabic","Geeza Pro","Amiri","Traditional Arabic",serif}
 .chain li{padding:28px 0 0 10px;font-size:16px}.chain li::before{left:auto;right:0}.chain li:not(:last-child)::after{left:0;right:16px}.chain b{font-size:17px}.fair ul{padding-left:0;padding-right:20px}code{direction:ltr;unicode-bidi:isolate}
 @media(max-width:860px){.chain li{padding:0 34px 18px 0}.chain li:not(:last-child)::after{right:7px;left:auto}}
+.top .only{font-size:17px;max-width:52ch;margin:0 0 26px;padding:12px 18px;border:1.5px solid var(--gold);border-radius:14px;color:#f3f7f3}.only strong{color:var(--gold)}.only a{color:#fff}
+.ki{background:var(--sage)}.ki .g{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px;margin-top:32px}
+.ki .c{background:#fff;border-radius:20px;padding:clamp(20px,3vw,32px)}.ki .c p{margin-top:10px}.ki .c .b{margin-top:18px}.ki h3{font:600 23px/1.3 var(--serif)}
+.adr{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:16px;padding:10px 10px 10px 16px;border-radius:14px;background:var(--night);direction:ltr}
+.adr code{flex:1 1 230px;color:var(--mint);font-size:16px}.adr button{min-height:44px;padding:0 18px;border:0;border-radius:22px;background:var(--mint);color:#06251b;font:600 15px system-ui,sans-serif;cursor:pointer}.adr button:hover{background:#a5efca}
+@media(max-width:860px){.ki .g{grid-template-columns:minmax(0,1fr)}}
 </style>
 </head>
 <body>
 <header class="hero"><div class="w">
-<nav aria-label="القائمة الرئيسية"><a class="m" href="#top" id="top">maktabati</a><a href="#example">أمثلة</a><a href="#start">ابدأ</a><a href="#data">البيانات</a><span class="lg" role="group" aria-label="اللغة"><a href="/" lang="en" hreflang="en">English</a><a href="/de/" lang="de" hreflang="de">Deutsch</a><a href="/tr/" lang="tr" hreflang="tr">Türkçe</a><a href="/ar/" lang="ar" hreflang="ar" aria-current=page>العربية</a></span></nav>
+<nav aria-label="القائمة الرئيسية"><a class="m" href="#top" id="top">maktabati</a><a href="#example">أمثلة</a><a href="#ai">اربط مساعدك الذكي</a><a href="#start">ابدأ</a><a href="#data">البيانات</a><span class="lg" role="group" aria-label="اللغة"><a href="/" lang="en" hreflang="en">English</a><a href="/de/" lang="de" hreflang="de">Deutsch</a><a href="/tr/" lang="tr" hreflang="tr">Türkçe</a><a href="/ar/" lang="ar" hreflang="ar" aria-current=page>العربية</a></span></nav>
 <div class="top">
 <div>
 <h1>آلاف الكتب الإسلامية الأصيلة، على بُعد ثوانٍ منك.</h1>
 <p><strong>اكتب سؤالك بكلامك المعتاد</strong> وستجده أمامك مع اسم الكتاب والمؤلف والجزء والصفحة. ومعك مكتبتان لا واحدة: الشاملة وOpenITI.</p>
+<p class="only"><strong>بحث فقط، دون ترجمة.</strong> اكتب سؤالك بالعربية. والنتائج نصوص أصلية، أكثرها بالعربية. <a href="#ai">أو اربط مساعدك الذكي: يترجم لك السؤال والنتائج.</a></p>
 <div class="row"><a class="b" href="https://huggingface.co/spaces/Maktabati/shamela-search">جرّبه في المتصفح</a><a class="b o" href="#start">احصل على المكتبة كاملة</a></div>
 <p class="small">ما تراه على الإنترنت مجرد عينة: 59 كتابًا مشهورًا مع القرآن الكريم، ومن دون نموذج لغوي. الكتب بالعربية. لا رسوم ولا اشتراك، صدقةً جارية</p>
 </div>
@@ -165,14 +172,23 @@ body,.tabs button{font-family:"Noto Naskh Arabic","Geeza Pro","Amiri","Tradition
 <li><b>مسلم بن الحجاج</b>مؤلف الكتاب</li>
 </ol>
 <p class="note">اضغط في البرنامج على اسم أي راوٍ لترى ما قاله فيه أهل الجرح والتعديل، مع الكتاب والصفحة. وتحت الإسناد ترى أين ورد الحديث أيضًا، كالبخاري 1/6. الأسانيد متوفرة في عشر طبعات من كتب الحديث، وقد ربطها الحاسوب آليًا فقد تجد فيها خطأ. ومجرد عرض الإسناد لا يعني أن الحديث صحيح.</p></div>
-<p style="border-inline-start:4px solid #1b6b4f;padding:4px 0 4px 16px;margin-top:28px"><strong>اسأل بلغتك.</strong> وإذا ربطت المكتبة بنموذج لغوي (عبر MCP أو skill) صار الأمر أسهل: تسأله بلغتك، فيبحث في الكتب بدلًا منك، ويخبرك بما وجد مع الكتاب والصفحة. وانتبه: الذي يترجم هو النموذج لا المكتبة. المكتبة تأتيك بالمواضع وتعرض النص الأصلي، وأكثره عربي، وليست لترجمة كتب كاملة. والنموذج قد يخطئ، فارجع إلى الأصل دائمًا.</p>
 <p class="note">يعرض البحث النص كما ورد في الكتاب. ومراتب الرواة هنا مختصرة من كلام ابن حجر.</p>
+</div></section>
+
+<section id="ai" class="ki"><div class="w">
+<h2>اسأل بلغتك بمساعدة نموذجك اللغوي</h2>
+<p class="lead">المكتبة نفسها لا تترجم، أما النموذج اللغوي فيستطيع: إذا ربطته بمكتبتي نقل سؤالك إلى العربية، وبحث في الكتب، وشرح لك ما وجده مع ذكر الكتاب والصفحة.</p>
+<div class="g">
+<div class="c"><h3>جرّب الآن من دون تثبيت</h3><p>أضف هذا العنوان في برنامج ذكاء اصطناعي يقبل خوادم MCP عن طريق عنوان. ولا حاجة إلى تسجيل الدخول.</p><div class="adr"><code id="mcp">https://maktabati-shamela-search.hf.space/mcp</code><button type="button" id="copy" data-done="تم النسخ">نسخ</button></div><p class="note">وراء هذا العنوان النسخة التجريبية الصغيرة: 59 كتابًا مع القرآن الكريم. وهي للتجربة وقد تكون بطيئة. وإن لم تُجب فهي متوقفة مؤقتًا: افتح <a href="https://huggingface.co/spaces/Maktabati/shamela-search">صفحة التجربة</a> مرة واحدة لتعود إلى العمل.</p></div>
+<div class="c"><h3>مع كتبك التي اخترتها</h3><p>ثبّت البرنامج واضغط على «ربط الذكاء الاصطناعي الخاص بي». تظهر لك إعدادات جاهزة، مثلًا لبرامج LM Studio وClaude Desktop وClaude Code وCodex. فيبحث مساعدك في الكتب التي اخترتها أنت.</p><a class="b" href="https://github.com/maktabati-ai/maktabati-rag/blob/main/docs/GUIDE.md#step-2-connect-your-ai-assistant">طريقة الربط (بالإنجليزية)</a></div>
+</div>
+<p class="note">اسأل مثلًا: «ابحث في القرآن الكريم وحده عن آيات الصبر». وإذا كان النموذج سحابيًا فإن سؤالك والمواضع تُرسل إلى الشركة. والنموذج قد يخطئ، فارجع إلى الأصل دائمًا.</p>
 </div></section>
 
 <section class="can"><div class="w">
 <h2>ماذا يمكنك أن تفعل؟</h2>
 <div class="g">
-<div><h3>ضيّق البحث</h3><p>في الفقه الحنفي وحده، أو عند عالم بعينه، أو في كتبك التي اخترتها؟ أنت تحدد ذلك.</p></div>
+<div><h3>ضيّق البحث</h3><p>في الفقه الحنفي وحده، أو عند عالم بعينه، أو في كتبك التي اخترتها، أو في القرآن الكريم وحده؟ أنت تحدد ذلك.</p></div>
 <div><h3>تابع القراءة</h3><p>اقرأ ما قبل الموضع وما بعده، مع الحواشي.</p></div>
 <div><h3>تتبّع الإسناد</h3><p>من روى الحديث، وفي أي الكتب ورد أيضًا؟</p></div>
 <div><h3>اسأل بلغتك</h3><p>بمساعدة نموذج لغوي على حاسوبك. وصفحة البحث متاحة بالعربية والإنجليزية والتركية والألمانية.</p></div>
@@ -228,6 +244,7 @@ body,.tabs button{font-family:"Noto Naskh Arabic","Geeza Pro","Amiri","Tradition
 <script>
 {const T=[...document.querySelectorAll('[role=tab]')],go=i=>T.forEach((t,k)=>{t.setAttribute('aria-selected',k==i);t.tabIndex=k==i?0:-1;document.getElementById('p'+k).hidden=k!=i});
 T.forEach((t,i)=>{t.onclick=()=>go(i);t.onkeydown=e=>{const d={ArrowRight:-1,ArrowLeft:1}[e.key];if(d){const n=(i+d+T.length)%T.length;go(n);T[n].focus()}}})}
+document.getElementById('copy').onclick=e=>{const b=e.currentTarget,t=b.textContent,c=document.getElementById('mcp');navigator.clipboard.writeText(c.textContent).then(()=>{b.textContent=b.dataset.done;setTimeout(()=>b.textContent=t,2000)}).catch(()=>getSelection().selectAllChildren(c))};
 </script>
 </body>
 </html>
